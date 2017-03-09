@@ -1,6 +1,6 @@
 # How to Create Your Own Windows Daemon
 
-To create your own service with Ruby you need to define a custom subclass of the `Win32::Daemon` class. Below is a basic outline. Note that I explicitly `require 'rubygems'` here because the service will not pick up your local gem environment since it is not running from a shell.
+To create your own Ruby service you need to define a custom subclass of the `Win32::Daemon` class. Below is a basic outline. Note that I explicitly `require 'rubygems'` here because the service will not pick up your local gem environment since it is not running from a shell.
 
 ```
 require 'rubygems'
