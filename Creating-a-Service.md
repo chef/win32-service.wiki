@@ -61,4 +61,6 @@ class MyDaemon < Win32::Daemon
   end
 end
 ```
+Note that it is not required for you to create your own hooks for these methods. You can still start and stop a service without defining these methods. It just means that nothing special will happen (beyond the starting and stopping) when it receives those signals.
+
 There are also hooks for `service_pause`, which pauses the service without actually stopping it, and `service_resume`, which resumes a paused service. However, in practice these are rarely defined. 
