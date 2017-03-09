@@ -57,7 +57,7 @@ class MyDaemon < Win32::Daemon
   end
 
   def service_stop
-    log.info("Service stopping")
+    log.info("Service stopping...")
   end
 end
 
