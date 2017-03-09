@@ -63,4 +63,18 @@ end
 ```
 Note that it is not required for you to create your own hooks for these methods. You can still start and stop a service without defining these methods. It just means that nothing special will happen (beyond the starting and stopping) when it receives those signals.
 
-There are also hooks for `service_pause`, which pauses the service without actually stopping it, and `service_resume`, which resumes a paused service. However, in practice these are rarely defined. 
+There are also hooks for `service_pause`, which pauses the service without actually stopping it, and `service_resume`, which resumes a paused service. However, in practice these are rarely defined.
+
+The `service_init` hook runs prior to entering your mainloop. Any setup code you need to run before the service actually starts should be put into this method. If you put setup code directly in the `service_main` method it could cause the service to timeout and fail before it ever has the chance to start. The Microsoft Service API mandates that the service must start within 10 seconds or a timeout will occur.
+
+```
+class MyDaemon < Win32::Daemon
+  def service_init
+    # Do prep work here
+  end
+
+  def service_main
+    # Put mainloop here
+  end
+end
+```
