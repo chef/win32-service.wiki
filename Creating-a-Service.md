@@ -34,4 +34,30 @@ class MyDaemon < Win32::Daemon
 end
 ```
 
+As you may have guessed, the `service_start` method is called when the service starts. A service starts by pressing the "start" button in the Services UI, or by using a powershell command. Services can also be configured to automatically start when the operating system boots.
+
+Likewise, the `service_stop` method is called when the service stops. Note that this does not cover stops caused by a code crash, but rather an explicit stop signal received via the Services UI (i.e. the "stop" button) or a powershell command.
+
+```
+require 'logger'
+
+class MyDaemon < Win32::Daemon
+  def log
+    @log ||= Logger.new("C:/my_log.txt")
+  end
+
+  def service_start
+    log.info("Service starting...")
+  end
+
+  def service_main
+    while running?
+      # Your code here
+    end
+  end
+
+  def service_stop
+    log.info("Service stopping")
+  end
+end
 
