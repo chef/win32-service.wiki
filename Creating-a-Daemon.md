@@ -78,3 +78,7 @@ class MyDaemon < Win32::Daemon
   end
 end
 ```
+
+### See Also
+
+[Daemons and Exception Handling](https://github.com/djberg96/win32-service/wiki/Daemons-and-Exception-Handling)
