@@ -60,4 +60,5 @@ class MyDaemon < Win32::Daemon
     log.info("Service stopping...")
   end
 end
-
+```
+There are also hooks for `service_pause`, which pauses the service without actually stopping it, and `service_resume`, which resumes a paused service. However, in practice these are rarely defined. 
