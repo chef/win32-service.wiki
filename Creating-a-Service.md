@@ -11,4 +11,14 @@ class MyDaemon < Win32::Daemon
 end
 ```
 
+A service has several "hooks" that it looks for, an interface that is defined by Microsoft. If you define these methods, they will be invoked by the service depending on the state. The hooks are:
+
+* service_init
+* service_main
+* service_start
+* service_stop
+* service_pause
+* service_resume
+
+
 
