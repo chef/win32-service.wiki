@@ -22,7 +22,7 @@ A service has several "hooks" that it looks for, an interface that is defined by
 * service_pause
 * service_resume
 
-Of these, the only one that is effectively mandatory is the `service_main` method. This serves as the "mainloop" of your service. You create this mainloop within the `service_main` method by using the internal `running?` method in a `while` loop within the `service_main` method. This is the core of your service. For example:
+Of these, the only one that is effectively mandatory is the `service_main` method. This serves as the "mainloop" of your service. You create this mainloop by using the internal `running?` method in a `while` loop within the `service_main` method. This is the core of your service. For example:
 
 ```
 class MyDaemon < Win32::Daemon
@@ -33,3 +33,5 @@ class MyDaemon < Win32::Daemon
   end
 end
 ```
+
+
