@@ -1,6 +1,6 @@
 # The win32-service Library
 
-The win32-service library is an interface for Microsoft Windows services. It allows you to create a service using pure Ruby code.
+The win32-service library is an interface for Microsoft Windows services. It allows you to interface with existing services, or create your own service, using pure Ruby code.
 
 ### What's a Service?
 
