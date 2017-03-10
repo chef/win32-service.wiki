@@ -79,7 +79,7 @@ class MyDaemon < Win32::Daemon
 end
 ```
 
-Finally, calling MyDaemon.mainloop is what puts the Daemon into a loop.
+Finally, calling `MyDaemon.mainloop` is what puts the Daemon into a loop.
 
 ### See Also
 
