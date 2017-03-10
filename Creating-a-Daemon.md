@@ -79,6 +79,8 @@ class MyDaemon < Win32::Daemon
 end
 ```
 
+Finally, calling MyDaemon.mainloop is what puts the Daemon into a loop.
+
 ### See Also
 
 [Daemons and Exception Handling](https://github.com/djberg96/win32-service/wiki/Daemons-and-Exception-Handling)
