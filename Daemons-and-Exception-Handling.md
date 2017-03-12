@@ -18,7 +18,7 @@ rescue Exception => err
 end
 ```
 
-At the very least, this will catch any obvious errors, such as a syntax error, when you launch your service. Your handling may vary, but this will at least show the backtrace. Not that the Windows Event Log will show that your service failed to start, but it will not display the backtrace explaining why it failed.
+At the very least, this will catch any obvious errors, such as a syntax error, when you launch your service. Your handling may vary, but this will at least show the backtrace. Note that the Windows Event Log will show that your service failed to start, but it will not display the backtrace explaining why it failed.
 
 ### Tip #2 - Dealing with Recovery Options
 
